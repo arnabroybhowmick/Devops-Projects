@@ -1,0 +1,21 @@
+ Setup Environment (Node.js & npm)
+
+Goal
+Install required software for deployment.
+
+Steps:
+Update system packages
+
+Install Node.js and npm
+
+Verify installation
+
+Commands:
+sudo apt update && sudo apt upgrade -y
+
+sudo apt install -y nodejs npm
+
+node -v && npm -v
+
+Expected Output:
+Node.js, npm versions - From command 3
