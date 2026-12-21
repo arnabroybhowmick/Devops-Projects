@@ -1,0 +1,251 @@
+Task 1 — Bash Environment & Workspace Setup
+Goal
+Verify that Bash is available on your system and create a clean workspace for this assignment.
+
+
+
+Steps
+Check your current shell
+
+Check Bash version
+
+Create a folder for the Bash assignment
+
+Move into the assignment folder
+
+Create a scripts folder
+
+Display your current working directory
+
+List the created folders
+
+Task 2 — Your First Bash Script
+Goal
+Create your first Bash script, make it executable, and run it from the terminal.
+
+
+
+Steps
+Navigate to the scripts directory
+
+Create and open the script file named first-script.sh in vi editor
+
+Add the shebang line
+
+Print a welcome message
+
+Print your Full Name
+
+Print the current date
+
+Save the file
+
+Give execute permission to the script
+
+Verify it has execute permissions
+Task 3 — Variables: User Information Script
+Goal
+Use variables to store and display user-related information.
+
+
+
+Steps
+Navigate to the scripts directory
+
+Create and open script named user-info.sh in vi editor
+
+Declare variables for your name, course name, topic name, and learning goal
+
+Print all variable values using echo
+
+Save the file
+
+Give execute permission to 
+Task 4 — Arrays & Loops: Tools Checklist Script
+Goal
+Use arrays and loops to print a checklist of tools or commands used in Bash scripting.
+
+
+
+Steps
+Navigate to the scripts directory
+
+Create and open script named tools-checklist.shin nano editor
+
+Create an array of basic Linux/Bash tools
+
+Use a loop to print each item from the array
+
+Display your Full Name in the script output
+
+Save the file
+
+Give execute permission to the script
+
+Verify it has execute permissions
+
+Run the script
+Task 5 — Loops: Number Counter Script
+Goal
+Use loops to repeat a task multiple times.
+
+
+
+Steps
+Navigate to the scripts directory
+
+Create and open script named counter.sh and open it in nano editor
+
+Print your Full Name
+
+Use a loop to print numbers from 1 to 5
+
+Add a message for each step
+
+Save the file
+
+Give execute permission to the script
+
+Verify it has execute permissions
+
+Run the script
+Task 6 — Files & Conditionals: File Validation Script
+Goal
+Use file checks and conditionals to verify whether files and directories exist.
+
+
+
+Steps
+Navigate to the bash-script-assignment directory
+
+Create a test directory
+
+Create a test file
+
+Navigate to scripts folder
+
+Create a script named file-check.shand open it in nano editor
+
+Use conditionals to check if the directory exists
+
+Use conditionals to check if the file exists
+
+Print success or failure messages
+
+Save the file
+
+Give execute permission to the script
+
+Verify it has execute permissions
+
+Run the script
+Task 7 — Conditionals: Pass or Retry Script
+Goal
+Use if-else conditionals to make decisions based on a variable value.
+
+
+
+Steps
+Navigate to the scripts directory
+
+Create and open a script named score-check.sh in nano editor
+
+Create a variable named score
+
+Use an if-else condition to check whether the score is greater than or equal to 70
+
+Print Pass if the score is 70 or above
+
+Print Retry if the score is below 70
+
+Run the script once with passing score
+
+Save the file
+
+Give execute permission to the script
+
+Verify it has execute permissions
+
+Run the script
+
+Change the score value and run again with retry score
+
+Save the file
+
+Run the script again
+Task 7 — Conditionals: Pass or Retry Script
+Goal
+Use if-else conditionals to make decisions based on a variable value.
+
+
+
+Steps
+Navigate to the scripts directory
+
+Create and open a script named score-check.sh in nano editor
+
+Create a variable named score
+
+Use an if-else condition to check whether the score is greater than or equal to 70
+
+Print Pass if the score is 70 or above
+
+Print Retry if the score is below 70
+
+Run the script once with passing score
+
+Save the file
+
+Give execute permission to the script
+
+Verify it has execute permissions
+
+Run the script
+
+Change the score value and run again with retry score
+
+Save the file
+
+Run the script again
+Task 8 — Functions: Final Bash Automation Script
+Goal
+Create a final Bash script using functions to organize reusable code.
+
+
+
+Steps
+Navigate to the scripts directory
+
+Create and open a script named final-automation.sh in nano editor
+
+Create a function to print a header
+
+Create a function to print user details
+
+Create a function to check required files and folders
+
+Create a function to print tools from an array using a loop
+
+Call all functions in correct order
+
+Save the file
+
+Give execute permission to the script
+
+Verify it has execute permissions
+
+Run the script
+ndustry Insight
+In real-world Linux and DevOps environments, Bash scripting is used to automate repeated tasks and reduce manual effort. Engineers use Bash scripts to check files, validate directories, print reports, run commands, and organize operational workflows.
+
+The concepts practiced in this assignment are the foundation of automation. Variables help store reusable values, arrays help manage multiple items, loops help repeat actions, conditionals help make decisions, and functions help organize scripts into clean reusable blocks.
+
+These skills are commonly used in server maintenance, deployment scripts, monitoring checks, backup scripts, and production support tasks.
+
+
+
+Verify it has execute permissions
+
+Run the script
+
+Run the script
