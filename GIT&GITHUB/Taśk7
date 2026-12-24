@@ -1,0 +1,17 @@
+Task 6 — Push and Open a Pull Request Using the AI Draft
+Goal: Push your branch and open a Pull Request against your own fork, using /pr-ready's drafted title and description as a starting point that you read critically and edit before using.
+
+
+
+Steps
+Push your branch to your fork
+
+Open a Pull Request with base repository set to your own fork (not upstream)
+
+Paste in the AI's drafted title and description, editing anything that is inaccurate or incomplete
+
+Expected Outputs
+The Pull Request base repository is <yourusername>/devops-micro-internship-interviews, not pravinmishraaws/devops-micro-internship-interviews
+
+The PR title and description are based on /pr-ready's draft, edited by you
+
