@@ -1,0 +1,14 @@
+Task 0 — Confirm Your Fork and Create a Feature Branch
+Goal
+Confirm you are working in your own fork, then create a dedicated branch for this assignment.
+
+
+
+Steps
+Move into your local clone of https://github.com/pravinmishraaws/devops-micro-internship-interviews.git (This is the upstream repository)
+
+Confirm origin points to your fork and upstream points to the original repository
+
+Create and switch to a new branch
+
+Confirm you are in the feature branch
