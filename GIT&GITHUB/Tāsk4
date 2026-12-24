@@ -1,0 +1,15 @@
+Task 3 — Prove the Hook Blocks the Risky Commit
+Goal
+Attempt to commit the staged file from Task 1 and confirm the hook rejects it.
+
+
+
+Commands
+git commit -m "add notification script"
+
+
+
+Expected Outputs
+The commit is rejected
+
+The hook prints BLOCKED: possible secret in scripts/notify.sh (and/or a size warning)
