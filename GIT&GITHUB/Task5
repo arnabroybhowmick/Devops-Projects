@@ -1,0 +1,22 @@
+Task 4 — Build the /pr-ready Skill
+Goal
+Create a manually invoked Claude Code skill that reads your staged changes and produces a PR-readiness report and a draft PR description, without writing, committing, or pushing anything itself.
+
+
+
+Steps
+Create .claude/skills/pr-ready/SKILL.md
+
+Add the skill definition below
+
+Start a new Claude Code session so the skill loads
+
+Run /pr-ready while the risky file from Task 1 is still staged
+
+
+Expected Outputs
+Claude reads the staged diff using Bash, Read, and Grep only
+
+Claude flags the hardcoded key and the debug echo statement
+
+Claude does not edit, commit, or push anything
