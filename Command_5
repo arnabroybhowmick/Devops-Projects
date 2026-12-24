@@ -1,0 +1,9 @@
+nano scripts/notify.sh
+
+git add scripts/notify.sh
+
+git commit -m "add notification script"
+
+In Claude Code:
+
+/pr-ready
