@@ -1,0 +1,15 @@
+Task 2 — Write a Real Git Pre-Commit Hook
+Goalhttps://github.com/arnabroybhowmick/Devops-Projects/tree/main/GIT%26GITHUB
+Create a tracked, shareable pre-commit hook that blocks a commit containing secret-like patterns or files over 1MB.
+
+
+
+Steps
+Create hooks/pre-commit
+
+Add the script below
+
+Make it executable
+
+Point Git at the tracked hooks folder
+
