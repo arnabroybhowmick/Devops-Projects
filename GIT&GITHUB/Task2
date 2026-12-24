@@ -1,0 +1,13 @@
+Task 1 — Stage a Change With Realistic Risk
+Goal
+Stage a change containing exactly what a real reviewer — human or AI — should catch: a hardcoded-looking secret and a leftover debug statement.
+
+
+
+Steps
+Create scripts/notify.sh
+
+Add the content below
+
+Stage the file
+
