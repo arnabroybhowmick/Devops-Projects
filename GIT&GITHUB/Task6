@@ -1,0 +1,17 @@
+Task 5 — Fix the Issues and Re-Verify
+Goal
+Remove the secret and debug statement, then prove both gates now pass clean.
+
+
+
+Steps
+Edit scripts/notify.sh to remove the hardcoded key and the debug echo
+
+Re-stage and commit
+
+Re-run /pr-ready
+
+Expected Outputs
+git commit succeeds with no BLOCKED message
+
+/pr-ready reports a clean risk report and drafts a PR title and description
