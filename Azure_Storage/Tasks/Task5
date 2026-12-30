@@ -1,0 +1,25 @@
+Task 5 — Test Your Website
+Goal
+Confirm that the Mini Finance application loads from the Azure Storage public endpoint.
+
+
+
+Steps
+Open a web browser.
+
+Paste the Primary endpoint URL copied earlier.
+
+Open the URL.
+
+Confirm that the Mini Finance application loads directly from Azure Storage.
+
+Confirm that the styling, images, and other assets load correctly.
+
+Copy the working website URL.
+
+Capture a screenshot showing the website running in the browser.
+
+
+
+Commands
+No terminal commands are required for this task.
