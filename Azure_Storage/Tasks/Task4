@@ -1,0 +1,26 @@
+Task 4 — Upload Your Website Files
+Goal
+Upload the complete Mini Finance website to the Azure Storage $web container.
+
+
+
+Steps
+In the Storage Account left menu, open Containers.
+
+Open the $web container created by Static Website Hosting.
+
+Select Upload.
+
+Select the contents of the extracted Mini Finance project folder. Ensure index.html will be directly inside $web, not inside an extra mini_finance folder.
+
+Include all HTML, CSS, JavaScript, images, and supporting assets. Preserve the original folder names, filenames, capitalization, and relative paths. Do not move files out of their original subfolders.
+
+Select Upload to confirm.
+
+Confirm that index.html appears at the $web root and that all supporting files retain the same folder structure as the local project.
+
+
+
+Commands
+No terminal commands are required for this task.
+
