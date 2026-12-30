@@ -1,0 +1,25 @@
+Task 1 — Create a Resource Group
+Goal
+Create an Azure Resource Group to keep resources organized.
+
+
+
+Steps
+Create the Resource Group through the Azure Portal or Azure CLI.
+
+Use the recommended name react-app-rg.
+
+Choose a region close to you, for example, North Europe.
+
+Confirm that the Resource Group has been created in the selected region.
+
+
+
+Commands
+az group create --name react-app-rg --location northeurope
+
+
+
+Expected Output
+An Azure Resource Group named react-app-rg exists in the selected region.
+
