@@ -1,0 +1,10 @@
+Industry Insight
+Azure Storage Static Website Hosting can serve HTML, CSS, JavaScript, images, and other static assets without a managed web server.
+
+Enabling the feature creates the dedicated $web container used as the website document root.
+
+The Primary endpoint is the public URL for the hosted website.
+
+Static hosting depends on correct filenames and relative asset paths; index.html is case sensitive.
+
+Storage-backed static hosting is suitable for static sites but does not run server-side application code.
