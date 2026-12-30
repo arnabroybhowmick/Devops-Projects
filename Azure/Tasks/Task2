@@ -1,0 +1,30 @@
+Provision Ubuntu VM with Correct Networking
+Goal
+Create a VM that can be accessed securely and can serve HTTP traffic.
+
+
+
+Steps
+Create an Azure Virtual Machine within the Resource Group created in Task 1 and ensure that a public IP address is assigned to the VM.
+
+Select a supported Ubuntu Server LTS image compatible with your selected VM size. Ubuntu 24.04 LTS is recommended.
+
+Select a suitable, cost-effective VM size based on your Azure subscription, regional availability, resource quotas, and application requirements. You may consider B-series VM sizes, such as B2ats v2, if available. Check free-tier eligibility and estimated costs before provisioning the VM.
+
+Use SSH-key authentication, which is recommended, or use a password.
+
+Allow the public inbound ports SSH 22 and HTTP 80.
+
+Configure the Network Security Group to allow SSH (port 22) only from your public IP address.
+
+Configure the Network Security Group to allow HTTP 80 from anywhere for the demonstration.
+
+Complete the VM deployment and open the VM overview.
+
+
+
+Commands
+Optional: Check available B-series VM sizes using Azure CLI.
+
+az vm list-skus --location northeurope --resource-type virtualMachines --size Standard_B --query "[].name" --output table
+Replace northeurope with your selected Azure region.
