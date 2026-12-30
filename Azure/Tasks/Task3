@@ -1,0 +1,25 @@
+SSH into the Azure VM
+Goal
+Successfully connect to the Azure VM.
+
+
+
+Steps
+Copy the VM public IP address.
+
+Open Terminal or Git Bash on your machine.
+
+Connect using the standard SSH command or the SSH-key command.
+
+Confirm that the Linux prompt is visible after login.
+
+
+
+Commands
+ssh azureuser@<PUBLIC_IP>
+ssh -i <your-key.pem> azureuser@<PUBLIC_IP>
+
+
+Expected Output
+The SSH connection succeeds and the Ubuntu Linux prompt is visible.
+
