@@ -1,0 +1,28 @@
+ Update OS and Install Prerequisites (Git, Node.js, npm)
+Goal
+Prepare the VM to build the React app.
+
+
+
+Steps
+Update and upgrade the Ubuntu packages.
+
+Install Git.
+
+Verify the Git version.
+
+Install Node.js and npm.
+
+Verify the Node.js and npm versions.
+
+If the app requires a newer Node.js version than the Ubuntu repository provides, upgrade using NodeSource only if needed.
+
+
+
+Commands
+sudo apt update && sudo apt upgrade -y
+sudo apt install -y git
+git --version
+sudo apt install -y nodejs npm
+node -v
+npm -v
