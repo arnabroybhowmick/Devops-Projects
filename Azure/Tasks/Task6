@@ -1,0 +1,59 @@
+Task 6 — Install and Configure Nginx to Serve the React Build
+Goal
+Serve the application through Nginx with SPA routing support.
+
+
+
+Steps
+Install Nginx.
+
+Enable Nginx to start automatically.
+
+Start Nginx.
+
+Check the Nginx service status.
+
+Open the default Nginx site configuration.
+
+Inside the server block, set root to /home/azureuser/my-react-app/build.
+
+Set index to index.html.
+
+Configure the location block with try_files $uri /index.html;.
+
+Test the Nginx configuration.
+
+Reload Nginx.
+
+
+
+Commands
+sudo apt install -y nginx
+sudo systemctl enable nginx
+sudo systemctl start nginx
+sudo systemctl status nginx --no-pager
+
+
+sudo nano /etc/nginx/sites-available/default
+
+
+
+server {
+listen 80;
+server_name _;
+ 
+root /home/azureuser/my-react-app/build;
+index index.html;
+ 
+location / {
+try_files $uri /index.html;
+}
+}
+sudo nginx -t
+
+sudo systemctl reload nginx
+
+
+
+Expected Output
+Nginx passes its configuration test and serves the React production build on port 80 with SPA routing enabled.
