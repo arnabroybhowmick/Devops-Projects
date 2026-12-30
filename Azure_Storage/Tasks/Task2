@@ -1,0 +1,35 @@
+Task 2 — Create a Storage Account
+Goal
+Create the Azure Storage Account that will host the static website.
+
+
+
+Steps
+Open https://portal.azure.com.
+
+Search for Storage accounts.
+
+Select Create.
+
+Choose your Free Subscription.
+
+Create a new Resource Group named mini-finance-rg.
+
+Set the Storage Account name to minifinance<uniqueid>. Replace <uniqueid> with your own unique suffix, such as minifinanceanjana123. The complete name must be globally unique, contain only lowercase letters and numbers, and be 3–24 characters long.
+
+Choose the nearest Azure region.
+
+If prompted for Primary service, select Azure Blob Storage or Azure Data Lake Storage.
+
+Set Performance to Standard.
+
+Set Redundancy to LRS.
+
+Select Review + Create.
+
+Select Create and wait for the deployment to finish.
+
+
+
+Commands
+No terminal commands are required for this task.
