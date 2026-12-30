@@ -1,0 +1,22 @@
+Task 8 — Basic Hardening
+Goal
+Apply basic security hygiene.
+
+
+
+Steps
+Restrict the SSH rule in the Network Security Group to your IP if it is not already restricted.
+
+Check the Ubuntu firewall status and confirm that port 80 is not blocked.
+
+Optionally install fail2ban as a bonus hardening step.
+
+
+
+Commands
+sudo ufw status
+
+
+
+Expected Output
+SSH access is restricted to your public IP address, and the server firewall does not block the required HTTP traffic.
