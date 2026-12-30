@@ -1,0 +1,30 @@
+Task 3 — Enable Static Website Hosting
+Goal
+Enable Azure Storage Static Website Hosting and record the public endpoint.
+
+
+
+Steps
+Open the newly created Storage Account.
+
+In the left menu, open Static website.
+
+Select Enable.
+
+Set the index document name to index.html.
+
+Set the error document path to index.html as an optional fallback.
+
+Select Save.
+
+Copy the Primary endpoint URL shown on the page.
+
+
+
+Commands
+No terminal commands are required for this task.
+
+
+
+Expected Output
+Static Website Hosting is enabled with index.html as the index document, and the Primary endpoint URL has been copied.
