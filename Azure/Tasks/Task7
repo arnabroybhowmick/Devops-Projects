@@ -1,0 +1,30 @@
+Task 7 — Test the Deployment (Public IP)
+Goal
+Confirm that the React app loads from the internet.
+
+
+
+Steps
+Open a browser.
+
+Go to http://<YOUR_VM_PUBLIC_IP>.
+
+Confirm that the home page loads.
+
+Confirm that your full name and deployment date are displayed correctly.
+
+Confirm that navigation works if the app has multiple routes.
+
+Open a route directly or navigate to it, then refresh the page.
+
+Confirm that the route still works after the refresh.
+
+
+
+Commands
+No terminal commands are required for this task.
+
+
+
+Expected Output
+The React application loads through the Azure VM public IP, navigation works, and SPA routes continue to work after refresh.
