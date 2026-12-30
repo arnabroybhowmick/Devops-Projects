@@ -1,0 +1,48 @@
+Clone, Personalize, and Build the React App
+Goal
+Update the React application with your full name and deployment date, then create the production build.
+
+
+Steps
+Go to your home directory.
+
+Clone the my-react-app repository.
+
+Enter the project directory.
+
+Open src/App.js using a text editor.
+
+Replace the name and date placeholders with your full name and deployment date. Keep the existing JSX structure.
+
+Save the file and exit the editor.
+
+Install the application dependencies.
+
+Run the production build.
+
+Verify that the build/ directory contains the production files.
+
+
+Commands
+cd ~
+git clone https://github.com/pravinmishraaws/my-react-app.git
+cd my-react-app
+nano src/App.js
+
+
+Update the corresponding content in App.js:
+
+<h2>Deployed by: <strong>Your Full Name</strong></h2>
+<p>Date: <strong>DD/MM/YYYY</strong></p>
+Replace Your Full Name and DD/MM/YYYY with your details.
+
+Save with Ctrl + O, press Enter, then exit with Ctrl + X.
+
+
+
+npm install
+npm run build
+ls -la build
+
+Expected Output
+src/App.js contains your full name and deployment date. The production build completes successfully, and the build/ directory contains the generated static files.
