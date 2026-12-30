@@ -1,0 +1,27 @@
+Task 1 — Download the Mini Finance Application
+Goal
+Download and extract the Mini Finance static website files.
+
+
+
+Steps
+Open the Mini Finance GitHub repository. - https://github.com/pravinmishraaws/mini_finance
+
+Click Code.
+
+Select Download ZIP.
+
+Extract the ZIP file on your local machine.
+
+Confirm that the extracted project contains index.html, style.css, images, and other supporting assets.
+
+
+
+Commands
+No terminal commands are required for this task.
+
+
+
+Expected Output
+The Mini Finance project is extracted locally with index.html and all supporting website files available.
+
